@@ -898,7 +898,7 @@ $('enviar-login').onclick = async () => {
     return;
   }
   fecharTudo();
-});
+};
 
 if(supabase){
   supabase.auth.onAuthStateChange(async (_ev, sessao) => {
